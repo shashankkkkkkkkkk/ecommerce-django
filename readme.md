@@ -51,7 +51,7 @@ python manage.py runserver
 
 
 # admin login
-Username: kalyan
+Username: Shashank
 Password: tiger
 
 ecommerce/
@@ -81,6 +81,6 @@ DEBUG = config('DEBUG', default=False, cast=bool)
 
 Kalyan BN
 💼 Django Full Stack Developer
-📧 [kalyanbn19@gmail.com
+📧 [bhsch.shashank.1947@gmail.com
 ]
-🌐 https://github.com/Tunder00
+🌐 https://github.com/shashankkkkkkkkkk
